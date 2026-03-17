@@ -1,5 +1,3 @@
-# Monitoring Assignment
-
 ## Overview
 I implemented a monitoring stack using Prometheus, Grafana, and Node Exporter.
 
@@ -14,5 +12,5 @@ I implemented a monitoring stack using Prometheus, Grafana, and Node Exporter.
 ## Result
 The system successfully monitored resource usage and triggered alerts when CPU usage exceeded the threshold.
 
-![Dashboard](screenshots\dashboard_grafana.png)
-![After_trigger](screenshots\after_trigger.png)
+![Dashboard](screenshots/dashboard_grafana.png)
+![After_trigger](screenshots/after_trigger.png)
